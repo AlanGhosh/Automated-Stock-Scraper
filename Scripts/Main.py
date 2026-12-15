@@ -1,4 +1,4 @@
-import AlertUpdate, LogSetup, YahooListCompile, DailyListCompile, DataDumpUpdate, InternalUpdate, InfoUpdate, DailyReport, CloudSync, UpdateDeep
+import AlertCheck, AlertUpdate, LogSetup, YahooListCompile, DailyListCompile, DataDumpUpdate, InternalUpdate, InfoUpdate, DailyReport, CloudSync
 import pathlib
 
 # 1. Resolve local project paths relative to this script
